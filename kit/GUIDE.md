@@ -37,3 +37,6 @@ Once five or more videos are public, read average_view_percentage, views, likes 
 
 ## Topic ideas (cross off by adding to topics.md; new ones welcome)
 Monty Hall's three doors; the teleporter that copies you; would you press a button for money if a stranger loses the same sum; the heap of sand (when does it stop being a heap); is your red my red; the birthday surprise in a room of 23; two envelopes; the experience machine; the liar's sentence; choosing a queue: why the other one seems faster; folding paper 42 times; the lazy ant on a stretching rope; Buridan's donkey between two equal choices; a chess board and grains of rice.
+
+## Getting better every day
+Before starting, read "Lessons" in topics.md and the latest entry in kit/IMPROVEMENTS.md, and apply them. After finishing, watch your own frames critically and write one line under "Lessons": what was weakest today and what to do better tomorrow. Do not repeat yesterday's weakness. A weekly review measures results and improves this kit.
