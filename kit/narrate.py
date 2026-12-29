@@ -22,7 +22,7 @@ def main(sid):
     for c in json.load(open('script.json'))['clips']:
         q=c['say'];best=(-1,)
         for txt in(q,strip(q)):
-            for sp in(1.05,1.15):
+            for sp in(1.0,1.05,1.1):
                 x=say(txt,sid,sp);h=hear(x);r=difflib.SequenceMatcher(None,nz(q),nz(h)).ratio()
                 if r>best[0]+.01:best=(r,x,h)
             if best[0]>.96:break
