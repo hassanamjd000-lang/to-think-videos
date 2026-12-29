@@ -21,4 +21,9 @@ def tone(a,d,k):t=np.arange(int(d*SR))/SR;return np.sin(2*np.pi*(a*t+a*2*t*t))*n
 for q in (json.load(open('sfx.json')) if os.path.exists('sfx.json') else []):
     k=q['k'];n=int(.4*SR)
     add(q['t'],{'pop':.4*tone(260,.2,25),'tick':.35*tone(900,.08,30),'ding':.45*pl(81,1),'whoosh':.5*np.convolve(rng.normal(size=n),np.ones(12)/12,'same')*np.hanning(n)}[k])
-F=int(1.2*SR);m[-F:]*=np.linspace(1,0,F);sf.write('mix.wav',m/abs(m).max()*.9,SR)
+if os.path.exists('voice.wav'):  # duck the music under the narration
+    v,r=sf.read('voice.wav');v=np.interp(np.arange(N)/SR,np.arange(len(v))/r,v,right=0) if r!=SR else np.pad(v,(0,max(0,N-len(v))))[:N]
+    e=np.convolve(abs(v),np.ones(11025)/11025,'same');m*=.5*(1-.6*np.clip(e/.03,0,1))
+else:v=0
+F=int(1.2*SR);m[-F:]*=np.linspace(1,0,F);m=m+v if np.ndim(v) else m
+sf.write('mix.wav',m/abs(m).max()*.9,SR)

@@ -1,9 +1,9 @@
 # TO THINK: daily Short kit
-Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one bright background per scene, big Cairo 900 Arabic captions popping in word by word, yellow wipe between scenes. **No narration**: captions, original synth music and sound effects only.
+Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one bright background per scene, big Cairo 900 Arabic captions popping in word by word, yellow wipe between scenes. **Narrated** by the kit's Arabic voice, with captions, original synth music and sound effects.
 
 ## Make one
 1. Work in a copy: `cp -r kit ~/day && cd ~/day`, then `npm i puppeteer-core @fontsource/cairo` and `pip install soundfile numpy`. Chrome is at /usr/bin/google-chrome.
-2. Write `script.json` (10-15 short captions; no overlong lines), run `python3 timing.py`, aim for 45-60 s. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.
+2. Write `script.json` (10-15 short captions; no overlong lines), with `say` = the full sentence with careful tashkeel, short and easy to pronounce (avoid rare names). `pip install sherpa-onnx`, then `python3 narrate.py 9` (voice 9, deep male, is the channel's voice: always the same) makes voice.wav and timing.json. Any clip under 0.85, or a garbled key word in the transcript: reword and run again. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.
 3. `page.html` is the finished example (episode 1, the car). Keep the helpers (fs, rr, back, io, pr, caption, badge, wipe, fonts) and write NEW drawings and scenes in `draw(t)` for today's subject; scene times come from `K[id].s/.e`. Do not reuse the car.
 4. Write `sfx.json`, run `python3 music.py <episode number>`.
 5. Preview before the full render: `node render.js s 1,5,10,...` writes s_T.jpg stills. LOOK at every scene at full size: nothing overlapping, cut off or misspelled; keep important things inside x 60-930 and y 250-1500.
@@ -13,6 +13,7 @@ Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one
 The channel owner cares about these most, the hashtags above all. Spend real effort on them.
 - **Title:** Arabic, ideally under 50 characters, a question that creates curiosity, strongest words first. It must match what the video shows. Write five, keep the best.
 - **Description:** line 1 repeats the question with the 1-2 main search words; line 2 asks for the viewer's answer in the comments; then the hashtags.
+- **Voice notice (always, licence condition):** a line in the description: "🎙️ التعليق الصوتي مُولَّد بالحاسوب".
 - **Hashtags:** 5 in total, in the description, no spaces inside a tag (use _):
   1. exactly one for today's subject (e.g. #سفينة_ثيسيوس)
   2. two broad ones people really use for this kind of video (e.g. #ألغاز #هل_تعلم #ذكاء #فلسفة)
@@ -51,3 +52,6 @@ Then choose the topic that is both good and timely. A trend is used only if it t
 What YouTube says it ranks Shorts by (help page, checked 2026-12-29): share of viewers who choose to watch rather than swipe, how much they watch, and fit with the viewer. It favours no format, and it lowers the reach of re-uploaded material that adds nothing. So work in this order: first two seconds, watching to the end, natural loop, then title and hashtags. Blogs quote exact thresholds (such as 70% viewed); treat those as rough guesses.
 
 Seasonal ideas: 30 Dec - 2 Jan: "If you could send one sentence to yourself a year ago?", "Did the new year really begin, or did we only agree on it?"
+
+## Voice
+Only Supertonic 3 through narrate.py (its licence allows commercial use if the description says the voice is computer generated). No other voice, no imitation of a real person. If the voice cannot be downloaded or stays unclear, make today's video without it (`python3 timing.py`, delete voice.wav) and say so in the report.

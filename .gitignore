@@ -6,3 +6,5 @@ kit/timing.json
 kit/sfx.json
 kit/l.txt
 s_*.jpg
+voice.wav
+__pycache__/
