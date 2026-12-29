@@ -22,3 +22,18 @@ The channel owner cares about these most, the hashtags above all. Spend real eff
 - Also fill the upload's `tags` field with 5-10 plain Arabic search words, including common spellings.
 - **Before uploading, check:** title present, description present, 5 hashtags inside the description, tags filled. If any is missing, do not upload until it is there.
 - Write the title and hashtags used into the topics.md line. From the second week on, read which videos did best and prefer the hashtags and title style of those.
+
+## Getting people to watch to the end
+- **First second:** movement and the full question on screen at once. No greeting, logo or title card. The first frame must make sense as a still picture.
+- **Something new every 2-3 s:** a drawing changes, moves or surprises. Cut any caption that does not move the question forward. Shorter is better than padded: 30-45 s is fine if the idea is done.
+- **Make it about the viewer:** "you", everyday things (car, phone, money, friends, sleep), two clear choices so everyone can take a side.
+- **Turn at about two thirds:** a twist that makes the first answer doubtful.
+- **Ending:** ask for a choice (first or second?), then let the last picture lead back into the first so the loop feels natural. No long outro.
+- **Puzzles with a right answer:** show the answer in the video and check it twice. Open questions: say honestly that there is no agreed answer.
+- Never: fake claims, bait the video does not deliver, asking for likes in exchange for something, bought or automated views or comments.
+
+## Learn from results
+Once five or more videos are public, read average_view_percentage, views, likes and comments per video before choosing the topic. Repeat what the best two have in common (topic type, opening, length), change one thing at a time, and drop what the weakest have in common. Note the lesson in one line under "Lessons" in topics.md. With fewer videos or very few views, do not draw conclusions.
+
+## Topic ideas (cross off by adding to topics.md; new ones welcome)
+Monty Hall's three doors; the teleporter that copies you; would you press a button for money if a stranger loses the same sum; the heap of sand (when does it stop being a heap); is your red my red; the birthday surprise in a room of 23; two envelopes; the experience machine; the liar's sentence; choosing a queue: why the other one seems faster; folding paper 42 times; the lazy ant on a stretching rope; Buridan's donkey between two equal choices; a chess board and grains of rice.
