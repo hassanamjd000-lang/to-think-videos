@@ -1,0 +1,8 @@
+node_modules/
+package*.json
+*.wav
+kit/*.mp4
+kit/timing.json
+kit/sfx.json
+kit/l.txt
+s_*.jpg
