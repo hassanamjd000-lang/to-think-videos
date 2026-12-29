@@ -3,11 +3,11 @@ Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one
 
 ## Make one
 1. Work in a copy: `cp -r kit ~/day && cd ~/day`, then `npm i puppeteer-core @fontsource/cairo` and `pip install soundfile numpy`. Chrome is at /usr/bin/google-chrome.
-2. Write `script.json` (10-15 short captions; no overlong lines), with `say` = the full sentence with careful tashkeel, short and easy to pronounce (avoid rare names). `pip install sherpa-onnx`, then `python3 narrate.py 9` (voice 9, deep male, is the channel's voice: always the same) makes voice.wav and timing.json. Any clip under 0.85, or a garbled key word in the transcript: reword and run again. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.
+2. Write `script.json` (10-15 short captions; no overlong lines), with `say` = the full sentence with careful tashkeel, short and easy to pronounce (avoid rare names). `pip install sherpa-onnx`, then `python3 narrate.py 1` (voice 1, bright female, chosen by the channel's owner on 2026-12-29, is the channel's voice: always the same; it can blur short opening questions, so make several takes of the hook at speeds 0.95-1.1 and keep the clearest) makes voice.wav and timing.json. Any clip under 0.85, or a garbled key word in the transcript: reword and run again. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.
 3. `page.html` is the finished example (episode 1, the car). Keep the helpers (fs, rr, back, io, pr, caption, badge, wipe, fonts) and write NEW drawings and scenes in `draw(t)` for today's subject; scene times come from `K[id].s/.e`. Do not reuse the car.
 4. Write `sfx.json`, run `python3 music.py <episode number>`.
 5. Preview before the full render: `node render.js s 1,5,10,...` writes s_T.jpg stills. LOOK at every scene at full size: nothing overlapping, cut off or misspelled; keep important things inside x 60-930 and y 250-1500.
-6. `bash build.sh to-think-NN-slug.mp4`, then look at frames of the finished file. Must stay under 100 MB.
+6. `bash build.sh to-think-NN-slug.mp4`, then look at frames of the finished file. Must stay under 100 MB. Also commit the day's page.html, script.json and sfx.json as `src/NN/`, so that the video can be changed later.
 
 ## Title, description, hashtags (required for every video, never skipped)
 The channel owner cares about these most, the hashtags above all. Spend real effort on them.

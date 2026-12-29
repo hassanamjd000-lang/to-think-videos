@@ -33,4 +33,4 @@ def main(sid):
         o+=[x,np.zeros(int(g*SR))];t+=L+int(g*SR)/SR
     v=np.concatenate(o);sf.write('voice.wav',np.tanh(v*1.2),SR);json.dump(dict(dur=round(t,3),clips=C),open('timing.json','w'),ensure_ascii=False)
     print('duration',round(t,1),'unclear clips:',bad)
-if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 4)
+if __name__=='__main__':main(int(sys.argv[1]) if len(sys.argv)>1 else 1)
