@@ -6,6 +6,8 @@
   Hashtags: #لغز_العمر #ألغاز #ذكاء #أسئلة_تفكير #Shorts
   Picture: yellow rays, smiling man in orange hoodie under a lie-detector dial, "هل يكذب هذا الرجل؟" (thumbnail set through update_video_thumbnail, image thumbs/02.jpg)
 
+- Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
+
 ## Finished but NOT uploaded (no video id; not a published day)
 (none)
 
