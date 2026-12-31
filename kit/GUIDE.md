@@ -33,6 +33,7 @@ The channel owner cares about these most, the hashtags above all. Spend real eff
   3. #Shorts
   The three most important come first: YouTube may show up to three beside the title. Look up on the web/YouTube that the broad ones are in use; vary them between days and never use one unrelated to the video (YouTube treats that and over-tagging as a violation).
 - Also fill the upload's `tags` field with 5-10 plain Arabic search words, including common spellings.
+- **Comment for the owner to pin (his wish 2026-12-31):** write one with every video and note it in topics.md as "Pin:". One short line in the channel's own voice, an easy choice or question about this video only, not a copy of the description. The upload service cannot post or pin it, so the publishing run gives it to the owner ready to copy: in the final report on a line of its own, and at the end of the "🚀" phone alert as "📌 علّق وثبّت:" plus the text.
 - **Before uploading, check:** title present, description present, 5 hashtags inside the description, tags filled. If any is missing, do not upload until it is there.
 - Write the title and hashtags used into the topics.md line. From the second week on, read which videos did best and prefer the hashtags and title style of those.
 

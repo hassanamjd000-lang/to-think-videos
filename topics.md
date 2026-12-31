@@ -15,6 +15,7 @@
   Hashtags: #مليون_أم_دينار #لو_خيروك #تحدي #رياضيات #Shorts
   Tags: مليون أم دينار، لغز المليون، ألغاز، الغاز، تحدي، ماذا تختار، لو خيروك، ألغاز ذكاء، أسئلة تفكير، التضاعف
   Thumbnail: thumbs/03.jpg
+  Pin: بصراحة، ماذا اخترت أول شيء؟ 💰 المليون أم 🪙 الدينار؟
   Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن"
 
 ## Lessons
