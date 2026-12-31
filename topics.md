@@ -19,10 +19,20 @@
 - Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
 
 ## Finished but NOT uploaded (no video id; not a published day)
-(none)
+- 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
+  Facts checked: 200,000 simulated games: stay 33.3%, change 66.7%; rule needed for this (host knows and always opens another goat door) is said in the video; "most people say no difference" agrees with the Wikipedia article on the Monty Hall problem (in one study of 228 people only 13% changed); 100 doors: 1/100 against 99/100
+  Title: ثلاثة أبواب وسيارة واحدة: هل تغيّر بابك؟ 🚪
+  Description: سيارة تختبئ خلف واحد من ثلاثة أبواب، والماعز ينتظرك خلف البابين الآخرين 🐐🚗 / فُتح باب وظهر الماعز: هل تتمسّك ببابك أم تنتقل إلى الباب الآخر؟ جاوب قبل أن ينتهي العدّ 👇 / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
+  Hashtags: #الأبواب_الثلاثة #سيارة_أم_ماعز #ألغاز #ذكاء #Shorts
+  Tags: لغز الأبواب الثلاثة, ثلاثة أبواب, سيارة أم ماعز, لغز السيارة والماعز, ألغاز ذكاء, الغاز صعبة مع الحل, احتمالات, هل تغير بابك, لغز رياضيات
+  Pin: بابك الأول 🚪 أم الباب الآخر 🔄؟ وأي خسارة أصعب عليك؟
+  TikTok: باب خلفه سيارة وبابان خلفهما ماعز 🐐 / تبقى على اختيارك أم تغيّره؟ / #الأبواب_الثلاثة #ألغاز #ذكاء #احتمالات / 🎙️ الصوت مُولَّد بالحاسوب
+  Picture: thumbs/04.jpg: sky blue rays, three big doors: yellow door 1 marked "بابك", red door with "؟", open door with a smiling goat; huge "هل تغيّر بابك؟"
+  Final check passed: evening 2026-12-31 (captions, sums, frames, voice transcript of the finished file)
 
 ## Daily numbers
 - 2026-12-31 03:13 (owner's YouTube Studio): 02 after 18 h: 1.1k views, 53.9% watched, 14 likes, 0 comments | 01 after 41 h: 1.2k views, 10 likes, 1 comment
+- 2026-12-31 19:50 UTC (Windsor): 03 after about 12 h: 1,153 views, 10 likes | 02: 1,172 views, 14 likes | 01: 1,251 views, 10 likes. Share watched and comments: no figures yet for these three.
 
 ## Lessons
 - 02: the voice blurs numbers such as "twenty-two" inside long sentences; try several takes and check the number word itself, not only the score. The solution part was the slowest: make it quicker next time.
@@ -32,3 +42,4 @@
 - Descriptions (owner, 2026-12-31): they looked the same from video to video. Each one is now written new for its own video; see GUIDE.
 - Numbers from the owner's YouTube Studio, 2026-12-31 03:13: 02 after 18 h: 1.1k views, 53.9% average watched (about 29 of 53 s, higher than usual for the channel), 14 likes, 0 comments. 01 after 41 h: 1.2k views, 10 likes, 1 comment. The 29 older videos average 577 views (lifetime).
 - Next videos (from these numbers, one video only, so a try and not a rule): the request to comment came at the very end, after many viewers had left. Ask for the answer already at the countdown ("write your choice before the time is up"), and put the surprise or a new turn before second 25. Compare comments and share watched with 02 and 03.
+- 04: changed tonight: the request to write the answer comes at the countdown (second 17), the surprise at second 24; comments should rise above 0. Weakest: the 100-door scene has very small goats and a calm picture for about 10 s; next time show fewer, bigger things there.

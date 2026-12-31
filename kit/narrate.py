@@ -16,7 +16,7 @@ def nz(t):t=re.sub('[أإآ]','ا',strip(t)).replace('ة','ه').replace('ى','ي
 def say(t,sid,sp):
     g=s.GenerationConfig();g.sid=sid;g.speed=sp;g.num_steps=10;g.extra={'lang':'ar'};x=np.array(T.generate(t,g).samples,dtype='float32')
     i=np.where(abs(x)>.012)[0];return x[max(0,i[0]-900):i[-1]+2500]
-def hear(x):st=R.create_stream();st.accept_waveform(SR,np.pad(x,8000));R.decode_stream(st);return st.result.text
+def hear(x):st=R.create_stream();st.accept_waveform(SR,np.pad(x,(8000,60000)));R.decode_stream(st);return st.result.text
 def main(sid):
     o=[np.zeros(int(.15*SR))];t=.15;C=[];bad=0
     for c in json.load(open('script.json'))['clips']:
