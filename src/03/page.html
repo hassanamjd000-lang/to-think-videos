@@ -83,7 +83,7 @@ function draw(t){g.save();g.clearRect(0,0,1080,1920);let dark=true,cap=true;cons
   for(let i=0;i<n;i++)miniBag(97+(i%24)*38.5,935+Math.floor(i/24)*23,1-.0,i==0?'#ff5a3c':GOLD);
   const v=q<1?n*1e6:2**29;txt('كل كيس = مليون',540,1535,64,'#fff',INK);at(540,840,1+.06*Math.max(0,Math.sin(pr(t,k.d30.s+2.1,.4)*Math.PI)),()=>txt(fmt(v),0,30,150,GOLD,INK));
  }else{split(t);const p=back(pr(t,k.cta.s-.1,.45));sides(t,p,p);vs(p);
-  at(540,1432,p,()=>{rr(-300,-72,600,144,40);fs('#fff');txt('20 يوماً فقط',0,28,92,RED)},Math.sin(t*3)*.015)}
+  at(790,1450,p,()=>txt('المليون',0,0,96,'#fff',INK));at(255,1450,p,()=>txt('الدينار',0,0,96,'#fff',INK))}
  if(cap)caption(t,dark);
  for(const s of[k.rule.s,k.choose.s,k.d10.s,k.d30.s,k.cta.s]){const d=t-(s-.15);if(Math.abs(d)<.17){const x=lp(-1300,1300,(d+.17)/.34);g.fillStyle='#fff';g.save();g.transform(1,0,-.2,1,190,0);g.fillRect(x-20,0,1120,1920);g.restore()}}
  g.restore()}
