@@ -6,18 +6,19 @@
   Hashtags: #لغز_العمر #لغز_رأس_السنة #ذكاء #ألغاز #Shorts (description was found empty on YouTube on 2026-12-31 and rewritten)
   Picture: yellow rays, smiling man in orange hoodie under a lie-detector dial, "هل يكذب هذا الرجل؟" (thumbnail set through update_video_thumbnail, image thumbs/02.jpg)
 
+- 03 | 2026-12-31 | million-or-dinar: a million now, or one dinar that doubles daily for 30 days | 40.5 s | video id FLAELLbnY5k | uploaded public about 09:05 Berlin | trend: "penny doubled or a million", a proven, much-shared format; own wording and drawings
+  Title: مليون الآن أم دينار يتضاعف كل يوم؟ 💰
+  Description: تخيّل أن أحدهم عرض عليك مليون دينار فوراً، أو ديناراً واحداً يتضاعف كل يوم حتى اليوم الثلاثين 💰 / المليون أم الدينار؟ اكتب اختيارك الأول بصراحة في التعليقات 👇
+  Hashtags: #مليون_أم_دينار #لو_خيروك #تحدي #رياضيات #Shorts
+  TikTok: مليون في يدك الآن، أم دينار صغير يكبر كل يوم؟ 🤔💰 / اختر قبل أن ينتهي العدّ! / #لو_خيروك #مليون_أم_دينار #ألغاز #تحدي / 🎙️ الصوت مُولَّد بالحاسوب
+  Pin: بصراحة، ماذا اخترت أول شيء؟ 💰 المليون أم 🪙 الدينار؟
+  Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن" (thumbnail set through update_video_thumbnail, image thumbs/03.jpg)
+  Final check passed: morning 2026-12-31 (captions, sums, frames, voice transcript)
+
 - Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
 
 ## Finished but NOT uploaded (no video id; not a published day)
-- 03 million-or-dinar: a million now, or one dinar that doubles daily for 30 days? File to-think-03-million-or-dinar.mp4, 40.5 s, made and checked 2026-12-31 (02:30 night), for the morning of 2026-12-31. Checked maths (day 1 = 1): day 10 = 512, day 20 = 524,288, day 21 = 1,048,576, day 30 = 536,870,912. Finding used: the "penny doubled or a million" question is a proven, much-shared format; own wording and drawings. Not seasonal.
-  Title: مليون الآن أم دينار يتضاعف كل يوم؟ 💰
-  Description: تخيّل أن أحدهم عرض عليك مليون دينار فوراً، أو ديناراً واحداً يتضاعف كل يوم حتى اليوم الثلاثين 💰 / المليون أم الدينار؟ اكتب اختيارك الأول بصراحة في التعليقات 👇 / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
-  Hashtags: #مليون_أم_دينار #لو_خيروك #تحدي #رياضيات #Shorts
-  Tags: مليون أم دينار، لغز المليون، ألغاز، الغاز، تحدي، ماذا تختار، لو خيروك، ألغاز ذكاء، أسئلة تفكير، التضاعف
-  Thumbnail: thumbs/03.jpg
-  TikTok: مليون في يدك الآن، أم دينار صغير يكبر كل يوم؟ 🤔💰 / اختر قبل أن ينتهي العدّ! / #لو_خيروك #مليون_أم_دينار #ألغاز #تحدي / 🎙️ الصوت مُولَّد بالحاسوب
-  Pin: بصراحة، ماذا اخترت أول شيء؟ 💰 المليون أم 🪙 الدينار؟
-  Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن"
+(none)
 
 ## Daily numbers
 - 2026-12-31 03:13 (owner's YouTube Studio): 02 after 18 h: 1.1k views, 53.9% watched, 14 likes, 0 comments | 01 after 41 h: 1.2k views, 10 likes, 1 comment
