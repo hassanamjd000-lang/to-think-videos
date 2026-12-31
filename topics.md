@@ -11,6 +11,7 @@
   Description: تخيّل أن أحدهم عرض عليك مليون دينار فوراً، أو ديناراً واحداً يتضاعف كل يوم حتى اليوم الثلاثين 💰 / المليون أم الدينار؟ اكتب اختيارك الأول بصراحة في التعليقات 👇
   Hashtags: #مليون_أم_دينار #لو_خيروك #تحدي #رياضيات #Shorts
   TikTok: مليون في يدك الآن، أم دينار صغير يكبر كل يوم؟ 🤔💰 / اختر قبل أن ينتهي العدّ! / #لو_خيروك #مليون_أم_دينار #ألغاز #تحدي / 🎙️ الصوت مُولَّد بالحاسوب
+  TikTok: posted 2026-12-31 11:12 Berlin (@nexora.shop111; service confirmed, no post id given)
   Pin: بصراحة، ماذا اخترت أول شيء؟ 💰 المليون أم 🪙 الدينار؟
   Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن" (thumbnail set through update_video_thumbnail, image thumbs/03.jpg)
   Final check passed: morning 2026-12-31 (captions, sums, frames, voice transcript)
