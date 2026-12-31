@@ -37,6 +37,7 @@ The channel owner cares about these most, the hashtags above all. Spend real eff
 Once five or more videos are public, read average_view_percentage, views, likes and comments per video before choosing the topic. Repeat what the best two have in common (topic type, opening, length), change one thing at a time, and drop what the weakest have in common. Note the lesson in one line under "Lessons" in topics.md. With fewer videos or very few views, do not draw conclusions.
 
 ## Topic ideas (cross off by adding to topics.md; new ones welcome)
+**First choice (owner's wish 2026-12-31: strong ideas with a big pull):** two sides to choose from, or a result nobody expects, understood in 2 s without sound. Examples, sums checked: a million seconds is about 11.6 days, a billion about 31.7 years; a rope around the Earth made 1 m longer lifts off by about 16 cm everywhere; a 0.1 mm sheet folded 42 times is thicker than the way to the Moon (about 440,000 km); three doors; a room of 23 people. Avoid abstract questions with nothing to see.
 Monty Hall's three doors; the teleporter that copies you; would you press a button for money if a stranger loses the same sum; the heap of sand (when does it stop being a heap); is your red my red; the birthday surprise in a room of 23; two envelopes; the experience machine; the liar's sentence; choosing a queue: why the other one seems faster; folding paper 42 times; the lazy ant on a stretching rope; Buridan's donkey between two equal choices; a chess board and grains of rice.
 
 ## Getting better every day
