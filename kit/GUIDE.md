@@ -54,6 +54,13 @@ Once five or more videos are public, read average_view_percentage, views, likes 
 Monty Hall's three doors; the teleporter that copies you; would you press a button for money if a stranger loses the same sum; the heap of sand (when does it stop being a heap); is your red my red; the birthday surprise in a room of 23; two envelopes; the experience machine; the liar's sentence; choosing a queue: why the other one seems faster; folding paper 42 times; the lazy ant on a stretching rope; Buridan's donkey between two equal choices; a chess board and grains of rice.
 
 ## Getting better every day
+**Daily learning (owner's wish 2026-12-31), done by the evening run before it chooses the topic:**
+1. Read once, for the videos of the last 7 days (Windsor.ai get_data, connector youtube, account 287975, date_preset last_7dT): video, video_title, video_view_count, video_like_count; and in a second read video, views, engaged_views, average_view_percentage, average_view_duration, comments, shares, subscribers_gained. No repeated reads: the daily YouTube quota is small and the morning upload needs the connection. If a read fails or a video has no figures yet (they lag 1 to 3 days), go on without and say so; never guess.
+2. Write one line per day in topics.md under "Daily numbers": date, then for each new video views, share watched, likes, comments.
+3. Compare with the earlier videos at about the same age, name the weakest point (start, middle, ending or comments), and change exactly ONE thing in tonight's video to improve it. Note under "Lessons" what was changed and which number should rise.
+4. Two days later check that number: keep what helped, drop what did not. One video proves nothing; make it a fixed rule only after at least three videos point the same way.
+5. In the evening report tell the owner in one sentence what was learned and what is different tonight.
+
 Before starting, read "Lessons" in topics.md and the latest entry in kit/IMPROVEMENTS.md, and apply them. After finishing, watch your own frames critically and write one line under "Lessons": what was weakest today and what to do better tomorrow. Do not repeat yesterday's weakness. A weekly review measures results and improves this kit.
 
 ## Search before every video (goal: views)

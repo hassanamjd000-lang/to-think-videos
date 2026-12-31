@@ -18,6 +18,9 @@
   Pin: بصراحة، ماذا اخترت أول شيء؟ 💰 المليون أم 🪙 الدينار؟
   Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن"
 
+## Daily numbers
+- 2026-12-31 03:13 (owner's YouTube Studio): 02 after 18 h: 1.1k views, 53.9% watched, 14 likes, 0 comments | 01 after 41 h: 1.2k views, 10 likes, 1 comment
+
 ## Lessons
 - 02: the voice blurs numbers such as "twenty-two" inside long sentences; try several takes and check the number word itself, not only the score. The solution part was the slowest: make it quicker next time.
 - 02 (picture): the dial and question read well at 200 px, but the first frame does not show the numbers 20 and 23 that make the riddle; next time put the puzzle itself in the first picture.
