@@ -1,6 +1,15 @@
 # TO THINK: daily Short kit
 Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one bright background per scene, big Cairo 900 Arabic captions popping in word by word, yellow wipe between scenes. **Narrated** by the kit's Arabic voice, with captions, original synth music and sound effects.
 
+## The goal (owner's priority, 2026-12-31): the channel should earn a monthly income
+Milestones (YouTube help, read 2026-12-31; YouTube changes its programme on 2027-02-01, so check again then): A) 500 subscribers + 3 public uploads + 3 million Shorts views in 90 days: support from viewers, where available. B) 1,000 subscribers + 10 million Shorts views in 90 days: share of advertising. Start on 2026-12-31: 58 subscribers, about 1,200 views per new video. Never promise the owner a sum or a date.
+What follows from it:
+- A few strong videos decide, not the average. Every evening think of five ideas and make only the one that most people would stop for and send to a friend. A weak idea is never made just to fill the day.
+- **Subscribers count too:** give a reason to come back: numbered series, each with its own drawings and thinking; in the last seconds of about every second video one short, honest reason ("a new riddle every morning"), never begging.
+- **Repeat winners:** when a video brings at least twice the median of the last ten, make another of the same kind within three days: new question, new drawings, same strength.
+- **Stay fit for earning:** YouTube does not pay for mass-produced or near-identical videos or for other people's material. So a new idea, new script, new drawings and a real explanation every time; colours, layout and structure visibly different; only own music and the licensed voice.
+- Each Sunday review states: subscribers, views of the last 28 and (when readable) 90 days, share of milestone A reached, and the one change expected to help most next week.
+
 ## Make one
 1. Work in a copy: `cp -r kit ~/day && cd ~/day`, then `npm i puppeteer-core @fontsource/cairo` and `pip install soundfile numpy`. Chrome is at /usr/bin/google-chrome.
 2. Write `script.json` (10-15 short captions; no overlong lines), with `say` = the full sentence with careful tashkeel, short and easy to pronounce (avoid rare names). `pip install sherpa-onnx`, then `python3 narrate.py 1` (voice 1, bright female, chosen by the channel's owner on 2026-12-29, is the channel's voice: always the same; it can blur short opening questions, so make several takes of the hook at speeds 0.95-1.1 and keep the clearest) makes voice.wav and timing.json. Any clip under 0.85, or a garbled key word in the transcript: reword and run again. Aim for 0.93 or more on every clip: short sentences of 4 to 8 words, common words. Numbers: prefer masculine forms with عامًا (اثنين وعشرين عامًا is clear, اثنتين وعشرين سنة is blurred), and listen to the number by itself. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.
