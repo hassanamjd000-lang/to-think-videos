@@ -9,6 +9,15 @@ Style: 1080x1920, 30 fps, 45-60 s, flat 2D drawings with thick ink outlines, one
 5. Preview before the full render: `node render.js s 1,5,10,...` writes s_T.jpg stills. LOOK at every scene at full size: nothing overlapping, cut off or misspelled; keep important things inside x 60-930 and y 250-1500.
 6. `bash build.sh to-think-NN-slug.mp4`, then look at frames of the finished file. Must stay under 100 MB. Also commit the day's page.html, script.json and sfx.json as `src/NN/`, so that the video can be changed later.
 
+## Final check (owner's wish 2026-12-31: no mistakes; required before EVERY upload)
+Done twice: in the evening by the run that makes the video, and again in the morning by the run that publishes it, also for a ready file. Check the finished mp4, not only the script.
+1. Read all captions from first to last as a new viewer: each follows from the one before, nothing contradicts, nothing is repeated, and the last question is new and NOT already answered in the video.
+2. Every number, date and result: calculate again; voice, caption, drawing, title and description must all say the same.
+3. Look at one frame from the end of every scene: spelling, nothing cut off, covered or empty.
+4. Transcribe the voice from the finished mp4 (recogniser in narrate.py): every key word and number is understood and cannot be taken for another (ثلاثين / عشرين).
+5. Title, description, hashtags and picture promise only what the video shows.
+Any error: correct it and repeat the check from the start (src/NN/ holds the sources). If it cannot be corrected, do not upload; tell the owner why. Note in topics.md: "final check passed", evening and morning.
+
 ## Title, description, hashtags (required for every video, never skipped)
 The channel owner cares about these most, the hashtags above all. Spend real effort on them.
 - **Title:** Arabic, ideally under 50 characters, a question that creates curiosity, strongest words first. It must match what the video shows. Write five, keep the best.
