@@ -16,18 +16,21 @@ Done twice: in the evening by the run that makes the video, and again in the mor
 3. Look at one frame from the end of every scene: spelling, nothing cut off, covered or empty.
 4. Transcribe the voice from the finished mp4 (recogniser in narrate.py): every key word and number is understood and cannot be taken for another (ثلاثين / عشرين).
 5. Title, description, hashtags and picture promise only what the video shows.
+6. Description and hashtags belong to this video alone (see below). After the upload read title, description and tags back from YouTube; an empty or wrong description is set once with update_video_details, for that video only.
 Any error: correct it and repeat the check from the start (src/NN/ holds the sources). If it cannot be corrected, do not upload; tell the owner why. Note in topics.md: "final check passed", evening and morning.
 
 ## Title, description, hashtags (required for every video, never skipped)
 The channel owner cares about these most, the hashtags above all. Spend real effort on them.
 - **Title:** Arabic, ideally under 50 characters, a question that creates curiosity, strongest words first. It must match what the video shows. Write five, keep the best.
-- **Description:** line 1 repeats the question with the 1-2 main search words; line 2 asks for the viewer's answer in the comments; then the hashtags.
+- **Description (owner's wish 2026-12-31, important): written new for every video, about THIS video only.** Never start from an earlier description or reuse its sentences. Compare with the last five in topics.md: no shared sentence and a different closing question.
+  1. line 1: this video's situation in one lively sentence, holding its main search word (YouTube shows this line first), not just the title again;
+  2. line 2: a question that only fits this video, to be answered in the comments (not always "write your opinion");
+  3. empty line, the 5 hashtags, empty line, and last of all the voice notice: the only sentence that is the same everywhere.
 - **Voice notice (always, licence condition):** a line in the description: "🎙️ التعليق الصوتي مُولَّد بالحاسوب".
-- **Hashtags:** 5 in total, in the description, no spaces inside a tag (use _):
-  1. exactly one for today's subject (e.g. #سفينة_ثيسيوس)
-  2. two broad ones people really use for this kind of video (e.g. #ألغاز #هل_تعلم #ذكاء #فلسفة)
-  3. one for the channel's niche (e.g. #أسئلة_تفكير)
-  4. #Shorts
+- **Hashtags:** 5 in total, in the description, no spaces inside a tag (use _). At least 3 of the 5 differ from the previous video's:
+  1. two for today's subject (e.g. #مليون_أم_دينار #لو_خيروك)
+  2. one or two broad ones that people really use and that fit (e.g. #ألغاز #تحدي #ذكاء #رياضيات #هل_تعلم)
+  3. #Shorts
   The three most important come first: YouTube may show up to three beside the title. Look up on the web/YouTube that the broad ones are in use; vary them between days and never use one unrelated to the video (YouTube treats that and over-tagging as a violation).
 - Also fill the upload's `tags` field with 5-10 plain Arabic search words, including common spellings.
 - **Before uploading, check:** title present, description present, 5 hashtags inside the description, tags filled. If any is missing, do not upload until it is there.
