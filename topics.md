@@ -24,6 +24,7 @@
   Tags: مليار ثانية, مليون ثانية كم يوم, كم سنة مليار ثانية, هل تعلم, معلومات غريبة, حقائق مدهشة, كم ثانية عشت, ارقام كبيرة
   Pin: وصلت إلى المليار ✅ أم ليس بعد ⏳؟
   TikTok: كم ثانية عشت حتى الآن؟ ⏱️ / خمّن قبل أن يظهر الجواب! / #مليار_ثانية #هل_تعلم #معلومات #أرقام / 🎙️ الصوت مُولَّد بالحاسوب
+  TikTok: posted 2027-01-01 11:12 Berlin (@nexora.shop111; service confirmed, no post id given)
   Picture: thumbs/05.jpg: pink rays, big yellow stopwatch with a face and "1,000,000,000", huge "هل عشت مليار ثانية؟" (thumbnail set through update_video_thumbnail)
   Final check passed: 2027-01-01 05:00 (captions, sums, frames, voice transcript of the finished file); morning 2027-01-01 again. After upload: public, title and description read back correct; tags sent twice (upload accepted, update confirmed) but the read field video_tags comes back empty
 
