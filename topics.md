@@ -40,7 +40,7 @@
   Pin: بأي رقم بدأت؟ 🔢 وهل عرفتُ ما في رأسك؟
   TikTok: اختر رقمًا ولا تخبر أحدًا 🤫 / هل أستطيع كشف ما في رأسك؟ / #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات / 🎙️ الصوت مُولَّد بالحاسوب
   Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟"
-  Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file)
+  Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file). Corrected the same evening: in "do not tell me" a raised finger looked rude; replaced by a zipper over the mouth, frames checked again
 
 ## On hold: do NOT publish (owner did not understand it, 2027-01-01)
 - 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
