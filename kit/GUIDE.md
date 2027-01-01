@@ -10,6 +10,22 @@ What follows from it:
 - **Stay fit for earning:** YouTube does not pay for mass-produced or near-identical videos or for other people's material. So a new idea, new script, new drawings and a real explanation every time; colours, layout and structure visibly different; only own music and the licensed voice.
 - Each Sunday review states: subscribers, views of the last 28 and (when readable) 90 days, share of milestone A reached, and the one change expected to help most next week.
 
+## Three-month plan, 1 January to 31 March 2027 (owner's decision 2027-01-01: "apply the same success"; comes before older topic advice in this guide)
+What works on strong channels (figures in topics.md): the viewer PLAYS or is tested. So every video is a small game or a surprise about the viewer, with no rule that needs explaining.
+Three series, taken in turn, each with its own look:
+- A "العب معي": a trick or game with the viewer (number in your head, follow the cup, choose a door with a surprise).
+- B "ركّز": an eye test against the clock (which line leads to the fish, find the hidden animal, odd one out, how many triangles). Solve every drawing by code: exactly one right answer, and show it in the video.
+- C "لن تصدّق": one surprising, checked number about the viewer (seconds lived, heartbeats, length of DNA).
+Rules: 25 to 40 s (this is the length decision, for odd and even numbers alike); the game starts in the first second; movement at once; speak to "you"; no person, name or rule appears without being introduced; one idea only; a face, animal or hand in the picture; countdown with "write your answer"; last line promises the next game only if that is true. Understanding test before rendering: read only the captions as someone who has never heard of it; if one sentence raises a question, rewrite it.
+Honest wording: no "only geniuses", no claim to measure intelligence or character.
+Take only the kind of idea from others: never their script, pictures, title or sequence. Near-identical videos are not paid by YouTube, so every video needs a new mechanism or a clearly new drawing.
+First ideas: 1 A number in your head (x2, +10, half, minus the first number = 5) | 2 B line to the fish | 3 C length of your DNA (check sources) | 4 A follow the ball under three cups | 5 B hidden cat among owls | 6 C heartbeats in a lifetime (check sources) | 7 A digit trick: a number 1 to 9 times 9, add the digits (always 9), minus 4 = 5 | 8 B how many triangles | 9 C rope around the Earth plus one metre | 10 A pick a card, it disappears (all cards change) | 11 B odd one out, three rounds | 12 B which tank fills first.
+Checkpoints (Sunday review; figures from YouTube only, missing ones are called missing):
+- 14 January: compare the series by views, share watched and subscribers gained; the best gets half of the days.
+- 31 January: drop the weakest series unless it gains most subscribers; try one new kind.
+- 1 February: read YouTube's new programme rules again and correct the goal if needed.
+- 28 February and 31 March: state the distance to milestone A openly, and what changes next.
+
 ## Make one
 1. Work in a copy: `cp -r kit ~/day && cd ~/day`, then `npm i puppeteer-core @fontsource/cairo` and `pip install soundfile numpy`. Chrome is at /usr/bin/google-chrome.
 2. Write `script.json` (10-15 short captions; no overlong lines), with `say` = the full sentence with careful tashkeel, short and easy to pronounce (avoid rare names). `pip install sherpa-onnx`, then `python3 narrate.py 1` (voice 1, bright female, chosen by the channel's owner on 2026-12-29, is the channel's voice: always the same; it can blur short opening questions, so make several takes of the hook at speeds 0.95-1.1 and keep the clearest) makes voice.wav and timing.json. Any clip under 0.85, or a garbled key word in the transcript: reword and run again. Aim for 0.93 or more on every clip: short sentences of 4 to 8 words, common words. Numbers: prefer masculine forms with عامًا (اثنين وعشرين عامًا is clear, اثنتين وعشرين سنة is blurred), and listen to the number by itself. First caption is a question that hooks in 2 s; include a 3 s countdown for the viewer to answer; end by asking for an answer in the comments.

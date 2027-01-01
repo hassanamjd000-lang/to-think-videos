@@ -66,3 +66,4 @@ Next ideas in this order: 1) "سأعرف الرقم في رأسك" (think of a n
 - 04: changed tonight: the request to write the answer comes at the countdown (second 17), the surprise at second 24; comments should rise above 0. Weakest: the 100-door scene has very small goats and a calm picture for about 10 s; next time show fewer, bigger things there.
 - 04 (owner, 2027-01-01): he did not understand who the host was, and found the video strange. Never bring in a person or rule without saying who or what it is. Test every script: would someone who has never heard of it understand each sentence? Prefer ideas that need no rules.
 - 05: shorter and simpler, one fact about the viewer. Weakest: the 1,000 tiny clocks can hardly be made out; next time fewer, larger things.
+- DECISION (owner, 2027-01-01): three-month plan in kit/GUIDE.md: games and tests for the viewer, 25 to 40 s for every video. This ends the odd/even length test. Next: series A, number in your head.
