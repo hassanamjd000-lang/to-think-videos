@@ -16,10 +16,7 @@
   Picture: split screen green / orange, smiling gold coin with ×2 against a purple bag "1,000,000", huge "مليون الآن" (thumbnail set through update_video_thumbnail, image thumbs/03.jpg)
   Final check passed: morning 2026-12-31 (captions, sums, frames, voice transcript)
 
-- Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
-
-## Finished but NOT uploaded (no video id; not a published day)
-- 05 | made 2027-01-01 for 2027-01-01 (replaces 04) | billion-seconds: a million seconds is 11.5 days, a billion more than 31 years | file to-think-05-billion-seconds.mp4 | 32.0 s | evergreen, chosen because it is understood at once | no season limit
+- 05 | 2027-01-01 | billion-seconds: a million seconds is 11.5 days, a billion more than 31 years | 32.0 s | video id 7IPsiJpV_sI | uploaded public about 09:05 Berlin | evergreen | file to-think-05-billion-seconds.mp4
   Facts checked by calculation (year of 365.2425 days): 1,000,000 s = 11.57 days; 1,000,000,000 s = 31.69 years; 20 years = 631 million s; 1,000 billion s = 31,689 years
   Title: هل عشت مليار ثانية؟ الجواب سيفاجئك! ⏱️
   Description: مليون ثانية تمرّ أسرع مما تظن، لكن مليار ثانية قصة أخرى تماماً ⏱️ / كم خمّنت قبل ظهور الجواب: سنة أم 10 سنوات أم أكثر؟ / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
@@ -27,8 +24,13 @@
   Tags: مليار ثانية, مليون ثانية كم يوم, كم سنة مليار ثانية, هل تعلم, معلومات غريبة, حقائق مدهشة, كم ثانية عشت, ارقام كبيرة
   Pin: وصلت إلى المليار ✅ أم ليس بعد ⏳؟
   TikTok: كم ثانية عشت حتى الآن؟ ⏱️ / خمّن قبل أن يظهر الجواب! / #مليار_ثانية #هل_تعلم #معلومات #أرقام / 🎙️ الصوت مُولَّد بالحاسوب
-  Picture: thumbs/05.jpg: pink rays, big yellow stopwatch with a face and "1,000,000,000", huge "هل عشت مليار ثانية؟"
-  Final check passed: 2027-01-01 05:00 (captions, sums, frames, voice transcript of the finished file)
+  Picture: thumbs/05.jpg: pink rays, big yellow stopwatch with a face and "1,000,000,000", huge "هل عشت مليار ثانية؟" (thumbnail set through update_video_thumbnail)
+  Final check passed: 2027-01-01 05:00 (captions, sums, frames, voice transcript of the finished file); morning 2027-01-01 again
+
+- Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
+
+## Finished but NOT uploaded (no video id; not a published day)
+(none)
 
 ## On hold: do NOT publish (owner did not understand it, 2027-01-01)
 - 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
