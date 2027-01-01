@@ -31,7 +31,16 @@
 - Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
 
 ## Finished but NOT uploaded (no video id; not a published day)
-(none)
+- 06 | made 2027-01-01 for 2027-01-02 | number-in-head (series A "العب معي"): pick 1 to 10, add the same number, add 10, halve, take away the first number: always 5 | file to-think-06-number-in-head.mp4 | 38.9 s | evergreen (trend search gave nothing timely; number tricks are a known, lasting format) | no season limit
+  Facts checked by calculation for every start number 1 to 10: (x + x + 10) / 2 - x = 5; with 20 instead of 10 the result is 10 (the last question; its answer is deliberately not in the video)
+  Title: هل أعرف الرقم في رأسك؟ جرّب الآن 🧠
+  Description: اختر رقمًا سرّيًا، واتبع أربع خطوات سهلة، وسأكشف الرقم الذي وصلت إليه في رأسك 🧠🔍 / هل أصبتُ معك؟ وكم يبقى لو أضفت 20 بدل 10؟ جاوب في التعليقات 👇 / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
+  Hashtags: #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات #Shorts
+  Tags: خمن الرقم, الرقم في رأسك, سأعرف رقمك, خدعة رياضية, خدع الأرقام, العاب ذهنية, تحدي الأرقام, اختر رقم من 1 الى 10
+  Pin: بأي رقم بدأت؟ 🔢 وهل عرفتُ ما في رأسك؟
+  TikTok: اختر رقمًا ولا تخبر أحدًا 🤫 / هل أستطيع كشف ما في رأسك؟ / #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات / 🎙️ الصوت مُولَّد بالحاسوب
+  Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟"
+  Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file)
 
 ## On hold: do NOT publish (owner did not understand it, 2027-01-01)
 - 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
@@ -57,6 +66,7 @@ Next ideas in this order: 1) "سأعرف الرقم في رأسك" (think of a n
 ## Daily numbers
 - 2026-12-31 03:13 (owner's YouTube Studio): 02 after 18 h: 1.1k views, 53.9% watched, 14 likes, 0 comments | 01 after 41 h: 1.2k views, 10 likes, 1 comment
 - 2026-12-31 19:50 UTC (Windsor): 03 after about 12 h: 1,153 views, 10 likes | 02: 1,172 views, 14 likes | 01: 1,251 views, 10 likes. Share watched and comments: no figures yet for these three.
+- 2027-01-01 19:50 UTC (Windsor): 05 after about 11 h: 1,139 views, 5 likes | 03: 1,136 views, 10 likes | 02: 1,391 views, 16 likes | 01: 1,253 views, 10 likes, 38.9% watched (27 s), 1 comment, 3 subscribers. Share watched and comments of 02, 03, 05: no figures yet.
 
 ## Lessons
 - 02: the voice blurs numbers such as "twenty-two" inside long sentences; try several takes and check the number word itself, not only the score. The solution part was the slowest: make it quicker next time.
@@ -70,3 +80,4 @@ Next ideas in this order: 1) "سأعرف الرقم في رأسك" (think of a n
 - 04 (owner, 2027-01-01): he did not understand who the host was, and found the video strange. Never bring in a person or rule without saying who or what it is. Test every script: would someone who has never heard of it understand each sentence? Prefer ideas that need no rules.
 - 05: shorter and simpler, one fact about the viewer. Weakest: the 1,000 tiny clocks can hardly be made out; next time fewer, larger things.
 - DECISION (owner, 2027-01-01): three-month plan in kit/GUIDE.md: games and tests for the viewer, 25 to 40 s for every video. This ends the odd/even length test. Next: series A, number in your head.
+- 06: changed tonight: the viewer plays along at every step (comments and share watched should rise above 01: 38.9%, 1 comment). Weakest: the explanation (second 30 to 34) moves quickly and the four steps look alike in rhythm; next time give the explanation one second more. The voice blurs "اضرب" and "اثنين" after "في": use "أضف" instead.
