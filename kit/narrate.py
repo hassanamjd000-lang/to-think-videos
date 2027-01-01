@@ -1,5 +1,5 @@
 """python3 narrate.py [voice_id]  -> script.json to voice.wav + timing.json (replaces timing.py)
-Each clip needs "say": full Arabic sentence WITH tashkeel. Voice: Supertonic 3 (OpenRAIL-M, commercial use allowed;
+Optional "sp": list of speeds to try. Each clip needs "say": full Arabic sentence WITH tashkeel. Voice: Supertonic 3 (OpenRAIL-M, commercial use allowed;
 the description MUST say the voice is computer generated). For every clip several takes are made, transcribed,
 and the clearest is kept. Prints a score per clip: below 0.85 -> reword that sentence and run again."""
 import sherpa_onnx as s,glob,json,re,os,sys,subprocess,difflib,numpy as np,soundfile as sf
@@ -22,7 +22,7 @@ def main(sid):
     for c in json.load(open('script.json'))['clips']:
         q=c['say'];best=(-1,)
         for txt in(q,strip(q)):
-            for sp in(1.0,1.05,1.1):
+            for sp in c.get('sp',(1.0,1.05,1.1)):
                 x=say(txt,sid,sp);h=hear(x);r=difflib.SequenceMatcher(None,nz(q),nz(h)).ratio()
                 if r>best[0]+.01:best=(r,x,h)
             if best[0]>.96:break

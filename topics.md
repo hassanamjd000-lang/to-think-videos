@@ -19,6 +19,18 @@
 - Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
 
 ## Finished but NOT uploaded (no video id; not a published day)
+- 05 | made 2027-01-01 for 2027-01-01 (replaces 04) | billion-seconds: a million seconds is 11.5 days, a billion more than 31 years | file to-think-05-billion-seconds.mp4 | 32.0 s | evergreen, chosen because it is understood at once | no season limit
+  Facts checked by calculation (year of 365.2425 days): 1,000,000 s = 11.57 days; 1,000,000,000 s = 31.69 years; 20 years = 631 million s; 1,000 billion s = 31,689 years
+  Title: هل عشت مليار ثانية؟ الجواب سيفاجئك! ⏱️
+  Description: مليون ثانية تمرّ أسرع مما تظن، لكن مليار ثانية قصة أخرى تماماً ⏱️ / كم خمّنت قبل ظهور الجواب: سنة أم 10 سنوات أم أكثر؟ / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
+  Hashtags: #مليار_ثانية #هل_تعلم #معلومات #أرقام #Shorts
+  Tags: مليار ثانية, مليون ثانية كم يوم, كم سنة مليار ثانية, هل تعلم, معلومات غريبة, حقائق مدهشة, كم ثانية عشت, ارقام كبيرة
+  Pin: وصلت إلى المليار ✅ أم ليس بعد ⏳؟
+  TikTok: كم ثانية عشت حتى الآن؟ ⏱️ / خمّن قبل أن يظهر الجواب! / #مليار_ثانية #هل_تعلم #معلومات #أرقام / 🎙️ الصوت مُولَّد بالحاسوب
+  Picture: thumbs/05.jpg: pink rays, big yellow stopwatch with a face and "1,000,000,000", huge "هل عشت مليار ثانية؟"
+  Final check passed: 2027-01-01 05:00 (captions, sums, frames, voice transcript of the finished file)
+
+## On hold: do NOT publish (owner did not understand it, 2027-01-01)
 - 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
   Facts checked: 200,000 simulated games: stay 33.3%, change 66.7%; rule needed for this (host knows and always opens another goat door) is said in the video; "most people say no difference" agrees with the Wikipedia article on the Monty Hall problem (in one study of 228 people only 13% changed); 100 doors: 1/100 against 99/100
   Title: ثلاثة أبواب وسيارة واحدة: هل تغيّر بابك؟ 🚪
@@ -29,6 +41,15 @@
   TikTok: باب خلفه سيارة وبابان خلفهما ماعز 🐐 / تبقى على اختيارك أم تغيّره؟ / #الأبواب_الثلاثة #ألغاز #ذكاء #احتمالات / 🎙️ الصوت مُولَّد بالحاسوب
   Picture: thumbs/04.jpg: sky blue rays, three big doors: yellow door 1 marked "بابك", red door with "؟", open door with a smiling goat; huge "هل تغيّر بابك؟"
   Final check passed: evening 2026-12-31 (captions, sums, frames, voice transcript of the finished file)
+
+## What strong channels publish (owner's wish 2027-01-01: take the kind of idea that works, always in our own wording, drawings and explanation; never copy a script, picture or title)
+Figures from vidIQ, Nov-Dec 2026:
+- kariZma (owner's example, 2.8M subscribers): "10 pictures, if you pass them you are highly focused" 24.7M; "I will guess your name" 23.9M; "10 mysterious riddles" 13.5M; "hard riddle with answer" 10.9M.
+- فتى الألغاز (2.26M subscribers, 1.17 billion views with only 384 videos): game-like Shorts: Arab countries game 97.4M; who can catch the longest fish 29.1M; puffer fish game 27.5M.
+- هل تعلم (6.9M subscribers): short emotional stories. Zack D. Films (30M): one surprising question, 25 to 40 s; "How far could your DNA stretch" 7.2M, "How blocks balance past a table's edge" 5.5M.
+- A study of 46 very successful animated Shorts (only winners, so a hint): explainers about 30 s, movement in the first second, usually "you" in the first 3 s, a person or face in the picture.
+Common: the viewer PLAYS or is tested, rules understood in 2 s, no long explanation.
+Next ideas in this order: 1) "سأعرف الرقم في رأسك" (think of a number, double it, add 10, halve it, take away the first number: always 5); 2) which tangled line leads to the fish; 3) find the hidden animal before the time is up; 4) how far would your DNA stretch (check figures); 5) rope around the Earth one metre longer.
 
 ## Daily numbers
 - 2026-12-31 03:13 (owner's YouTube Studio): 02 after 18 h: 1.1k views, 53.9% watched, 14 likes, 0 comments | 01 after 41 h: 1.2k views, 10 likes, 1 comment
@@ -43,3 +64,5 @@
 - Numbers from the owner's YouTube Studio, 2026-12-31 03:13: 02 after 18 h: 1.1k views, 53.9% average watched (about 29 of 53 s, higher than usual for the channel), 14 likes, 0 comments. 01 after 41 h: 1.2k views, 10 likes, 1 comment. The 29 older videos average 577 views (lifetime).
 - Next videos (from these numbers, one video only, so a try and not a rule): the request to comment came at the very end, after many viewers had left. Ask for the answer already at the countdown ("write your choice before the time is up"), and put the surprise or a new turn before second 25. Compare comments and share watched with 02 and 03.
 - 04: changed tonight: the request to write the answer comes at the countdown (second 17), the surprise at second 24; comments should rise above 0. Weakest: the 100-door scene has very small goats and a calm picture for about 10 s; next time show fewer, bigger things there.
+- 04 (owner, 2027-01-01): he did not understand who the host was, and found the video strange. Never bring in a person or rule without saying who or what it is. Test every script: would someone who has never heard of it understand each sentence? Prefer ideas that need no rules.
+- 05: shorter and simpler, one fact about the viewer. Weakest: the 1,000 tiny clocks can hardly be made out; next time fewer, larger things.
