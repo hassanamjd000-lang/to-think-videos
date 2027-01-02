@@ -35,6 +35,7 @@
   Hashtags: #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات #Shorts
   Tags: خمن الرقم, الرقم في رأسك, سأعرف رقمك, خدعة رياضية, خدع الأرقام, العاب ذهنية, تحدي الأرقام, اختر رقم من 1 الى 10
   Pin: بأي رقم بدأت؟ 🔢 وهل عرفتُ ما في رأسك؟
+  TikTok file: to-think-06-robot-tiktok.mp4 (the same puzzle with the channel's robot presenter; the owner wants this one on TikTok instead of the YouTube file, 2027-01-02)
   TikTok: اختر رقمًا ولا تخبر أحدًا 🤫 / هل أستطيع كشف ما في رأسك؟ / #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات / 🎙️ الصوت مُولَّد بالحاسوب
   Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟" (thumbnail set through update_video_thumbnail)
   Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file). Corrected the same evening: in "do not tell me" a raised finger looked rude; replaced by a zipper over the mouth, frames checked again
@@ -84,3 +85,4 @@ Next ideas in this order: 1) "سأعرف الرقم في رأسك" (think of a n
 - 05: shorter and simpler, one fact about the viewer. Weakest: the 1,000 tiny clocks can hardly be made out; next time fewer, larger things.
 - DECISION (owner, 2027-01-01): three-month plan in kit/GUIDE.md: games and tests for the viewer, 25 to 40 s for every video. This ends the odd/even length test. Next: series A, number in your head.
 - 06: changed tonight: the viewer plays along at every step (comments and share watched should rise above 01: 38.9%, 1 comment). Weakest: the explanation (second 30 to 34) moves quickly and the four steps look alike in rhythm; next time give the explanation one second more. The voice blurs "اضرب" and "اثنين" after "في": use "أضف" instead.
+- DECISION (owner, 2027-01-02): from now on only the new content is published: every video is presented by the channel's own robot, in the bright 3D style of trials/robot-trial-number-in-head-4k.mp4. See kit/robot/ROBOT.md. The old flat style and the boy with the glass head are not used any more.
