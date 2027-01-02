@@ -28,10 +28,7 @@
   Picture: thumbs/05.jpg: pink rays, big yellow stopwatch with a face and "1,000,000,000", huge "هل عشت مليار ثانية؟" (thumbnail set through update_video_thumbnail)
   Final check passed: 2027-01-01 05:00 (captions, sums, frames, voice transcript of the finished file); morning 2027-01-01 again. After upload: public, title and description read back correct; tags sent twice (upload accepted, update confirmed) but the read field video_tags comes back empty
 
-- Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
-
-## Finished but NOT uploaded (no video id; not a published day)
-- 06 | made 2027-01-01 for 2027-01-02 | number-in-head (series A "العب معي"): pick 1 to 10, add the same number, add 10, halve, take away the first number: always 5 | file to-think-06-number-in-head.mp4 | 38.9 s | evergreen (trend search gave nothing timely; number tricks are a known, lasting format) | no season limit
+- 06 | 2027-01-02 | number-in-head (series A "العب معي"): pick 1 to 10, add the same number, add 10, halve, take away the first number: always 5 | file to-think-06-number-in-head.mp4 | 38.9 s | video id t6E1GuMAuFU | uploaded public about 09:05 Berlin | evergreen (trend search gave nothing timely; number tricks are a known, lasting format)
   Facts checked by calculation for every start number 1 to 10: (x + x + 10) / 2 - x = 5; with 20 instead of 10 the result is 10 (the last question; its answer is deliberately not in the video)
   Title: هل أعرف الرقم في رأسك؟ جرّب الآن 🧠
   Description: اختر رقمًا سرّيًا، واتبع أربع خطوات سهلة، وسأكشف الرقم الذي وصلت إليه في رأسك 🧠🔍 / هل أصبتُ معك؟ وكم يبقى لو أضفت 20 بدل 10؟ جاوب في التعليقات 👇 / (empty line, hashtags, empty line) / 🎙️ التعليق الصوتي مُولَّد بالحاسوب
@@ -39,8 +36,14 @@
   Tags: خمن الرقم, الرقم في رأسك, سأعرف رقمك, خدعة رياضية, خدع الأرقام, العاب ذهنية, تحدي الأرقام, اختر رقم من 1 الى 10
   Pin: بأي رقم بدأت؟ 🔢 وهل عرفتُ ما في رأسك؟
   TikTok: اختر رقمًا ولا تخبر أحدًا 🤫 / هل أستطيع كشف ما في رأسك؟ / #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات / 🎙️ الصوت مُولَّد بالحاسوب
-  Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟"
+  Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟" (thumbnail set through update_video_thumbnail)
   Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file). Corrected the same evening: in "do not tell me" a raised finger looked rude; replaced by a zipper over the mouth, frames checked again
+  Morning check passed: 2027-01-02 (captions, sums, frames, voice transcript of the finished file)
+
+- Older videos already on the channel (seen 2026-12-30), avoid close repeats: experience machine, trolley problem, Ship of Theseus, twin puzzle, does observing change reality, is time an illusion, many worlds, is beauty objective, is memory accurate.
+
+## Finished but NOT uploaded (no video id; not a published day)
+(none)
 
 ## On hold: do NOT publish (owner did not understand it, 2027-01-01)
 - 04 | made 2026-12-31 for 2027-01-01 | three-doors: three doors, one car, two goats; the host opens a goat door: stay or change? (changing wins 2 of 3) | file to-think-04-three-doors.mp4 | 53.3 s | evergreen (the trend search gave nothing useful) | no season limit
