@@ -1,0 +1,1 @@
+Trial video with the channel's own robot presenter (2027-01-02), not approved yet. robot.py + anim.py: Blender (pip bpy 5.3) frames; m.js: scenes (three.js); mix.py: music and sound; voice: vidIQ voiceover 'Haytham', pitched in voice.py.
