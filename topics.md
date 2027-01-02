@@ -37,6 +37,7 @@
   Pin: بأي رقم بدأت؟ 🔢 وهل عرفتُ ما في رأسك؟
   TikTok file: to-think-06-robot-tiktok.mp4 (the same puzzle with the channel's robot presenter; the owner wants this one on TikTok instead of the YouTube file, 2027-01-02)
   TikTok: اختر رقمًا ولا تخبر أحدًا 🤫 / هل أستطيع كشف ما في رأسك؟ / #خمن_الرقم #ألعاب_ذهنية #تحدي #رياضيات / 🎙️ الصوت مُولَّد بالحاسوب
+  TikTok: posted 2027-01-02 11:12 Berlin (@nexora.shop111; file to-think-06-robot-tiktok.mp4; service confirmed, no post id given)
   Picture: thumbs/06.jpg: violet rays, big smiling face looking up at its glass-topped head, a hand with a magnifying glass showing a red "؟", balls 7, 3, 9; huge "هل أعرف الرقم في رأسك؟" (thumbnail set through update_video_thumbnail)
   Final check passed: evening 2027-01-01 (captions, sums, frames, voice transcript of the finished file). Corrected the same evening: in "do not tell me" a raised finger looked rude; replaced by a zipper over the mouth, frames checked again
   Morning check passed: 2027-01-02 (captions, sums, frames, voice transcript of the finished file)
